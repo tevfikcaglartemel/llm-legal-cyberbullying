@@ -1,0 +1,8 @@
+# Ana deney analizi (stats_analysis.py) - raporlanan değerler bu sürümlerle doğrulandı
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+# Ek deney sorguları (ek_deney.py) bu sürümlerle çalıştırıldı: openai==2.21.0, pandas==3.0.1, numpy==2.4.2 (Python 3.14.3)
+openai==2.21.0
+openpyxl
